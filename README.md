@@ -98,7 +98,9 @@ Instead of navigating through multiple settings menus, simply swipe the edge han
 
    Package name - "com.jay.edge"
 
-   Version - 1.0
+   Version - 0.1 Beta
+
+   Codename - Fluffy Cake
 
    Minimum SDK - SDK 28
    (AndroidPie)
