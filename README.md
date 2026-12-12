@@ -1,10 +1,9 @@
 # KoffeePanel
 
-Edge Panel
 
 A lightweight Android edge panel that gives you quick access to system controls, shortcuts, and useful actions from anywhere on your device.
 
-Instead of navigating through multiple settings menus, simply swipe the edge handle to open your panel.
+Instead of navigating through multiple settings menus, simply swipe the edge handle to open your panel!
 
 ## Features
 
@@ -98,18 +97,27 @@ app/build/outputs/apk/debug/
 
 ## Technical Information
 
-Property| Value
-Application name| Edge Panel
-Package name| "com.jay.edge"
-Version| 1.0
-Minimum Android| Android 9.0
-Target SDK| 33
-Compile SDK| 34
-Language| Java
-Build system| Gradle
-Android Gradle Plugin| 8.5.2
+ Package name - "com.jay.edge"
 
-Permissions
+ Version - 1.0
+
+ Minimum SDK - SDK 28
+ (AndroidPie)
+
+ Target SDK - SDK 33
+ (AndroidTiramisu)
+
+ Compile SDK - SDK 34 (AndroidUpsideDownCake)
+
+ Primary Language - Java
+
+ Secondary Language - Null
+
+ Build system - Gradle
+
+ Android Gradle Plugin - v8.5.2
+
+## Permissions
 
 Edge Panel uses Android's Accessibility Service to:
 
@@ -122,31 +130,13 @@ The Modify System Settings permission is used for brightness and screen rotation
 
 Camera access through Android's CameraManager is used to control the flashlight.
 
-Privacy
+## Privacy
 
 Edge Panel does not require an internet permission in its current Android manifest.
 
 Application shortcuts are populated using Android's launcher activity query.
 
-Project Structure
-
-EdgePanel/
-├── build.gradle
-├── settings.gradle
-└── app/
-    ├── build.gradle
-    └── src/
-        └── main/
-            ├── AndroidManifest.xml
-            ├── java/
-            │   └── com/jay/edge/
-            │       ├── MainActivity.java
-            │       └── PanelService.java
-            └── res/
-                └── xml/
-                    └── access.xml
-
-License
+## License
 
 Empty for now.
 
