@@ -1,145 +1,157 @@
 # KoffeePanel
 
-
 A lightweight Android edge panel that gives you quick access to system controls, shortcuts, and useful actions from anywhere on your device.
 
 Instead of navigating through multiple settings menus, simply swipe the edge handle to open your panel!
 
-## Features
+# ✅ Features
 
-## System Controls
+ ⚙️ System Controls
 
-- Media volume slider
-- Ring volume slider
-- Screen brightness slider
-- Screenshot
-- Lock screen
-- Power menu
-- Auto-rotate toggle
-- Manual screen rotation
-- Flashlight toggle
+  - Media volume slider
+  - Ring volume slider
+  - Screen brightness slider
+  - Screenshot
+  - Lock screen
+  - Power menu
+  - Auto-rotate toggle
+  - Manual screen rotation
+  - Flashlight toggle
 
-## Navigation
+ 🧭 Navigation
 
-- Back
-- Home
-- Recent apps
-- Notification panel
-- Quick Settings
+  - Back
+  - Home
+  - Recent apps
+  - Notification panel
+  - Quick Settings
 
-## Media Controls
+ 🎵 Media Controls
 
-- Previous track
-- Play / Pause
-- Next track
+  - Previous track
+  - Play / Pause
+  - Next track
 
-## App Shortcuts
+ 📱 App Shortcuts
 
-- Add installed applications to your edge panel.
-- Launch applications directly from the panel.
+  - Add installed applications to your edge panel.
+  - Launch applications directly from the panel.
 
-## Customization
+ 🎨 Customization
 
-- Enable or disable individual buttons.
-- Choose between left-side and right-side edge handles.
-- Customize which controls appear in the panel.
+  - Enable or disable individual buttons.
+  - Choose between left-side and right-side edge handles.
+  - Customize which controls appear in the panel.
 
-## Screenshots
+ 📷 Screenshots
 
-Screenshots coming soon.
+  Screenshots coming soon.
 
-## Requirements
+ 📋 Requirements
 
-- Android 9.0 (API 28) or newer.
-- Accessibility Service support.
-- Additional Modify System Settings permission for brightness and rotation controls.
+  - Android 9.0 (API 28) or newer.
+  - Accessibility Service support.
+  - Additional Modify System Settings permission for brightness and rotation controls.
 
-## Installation
+ 📥 Installation
 
-1. Download and install the APK.
-2. Open Edge Panel.
-3. Select Turn on Edge Panel (Accessibility).
-4. Find Edge Panel in Android Accessibility settings and enable its service.
-5. Return to the app.
-6. Allow Modify System Settings when prompted.
-7. Configure your preferred controls and shortcuts.
+  1. Download and install the APK.
+  2. Open Edge Panel.
+  3. Select Turn on Edge Panel (Accessibility).
+  4. Find Edge Panel in Android Accessibility settings and enable its service.
+  5. Return to the app.
+  6. Allow Modify System Settings when prompted.
+  7. Configure your preferred controls and shortcuts.
 
-Once enabled, a small handle appears along the selected screen edge.
+  Once enabled, a small handle appears along the selected screen edge.
 
-Swipe the handle inward to open the panel.
+  Swipe the handle inward to open the panel.
 
-## Building from Source
+ 🛠️ Building from Source
 
- Requirements
+  Requirements
 
-- Android Studio
-- Android SDK
-- JDK compatible with Gradle 8.7
-- Android SDK Platform 34
+   - Android Studio
+   - Android SDK
+   - JDK compatible with Gradle 8.7
+   - Android SDK Platform 34
 
-## Build
+ 🔨 Build
 
-1. Clone the repository:
+ 1. Clone the repository:
    
    git clone https://github.com/YOUR_USERNAME/EdgePanel.git
 
-2. Open the project in Android Studio.
+ 2. Open the project in Android Studio.
 
-3. Allow Gradle to synchronize.
+ 3. Allow Gradle to synchronize.
 
-4. Build the APK using:
+ 4. Build the APK using:
    
    Build → Build Bundle(s) / APK(s) → Build APK(s)
 
-The generated APK will be available under:
+ The generated APK will be available  under:
 
-app/build/outputs/apk/debug/
+ app/build/outputs/apk/debug/
 
-## Technical Information
+ 🔧 Technical Information
 
- Package name - "com.jay.edge"
+   Package name - "com.jay.edge"
 
- Version - 1.0
+   Version - 1.0
 
- Minimum SDK - SDK 28
- (AndroidPie)
+   Minimum SDK - SDK 28
+   (AndroidPie)
 
- Target SDK - SDK 33
- (AndroidTiramisu)
+   Target SDK - SDK 33
+   (AndroidTiramisu)
 
- Compile SDK - SDK 34 (AndroidUpsideDownCake)
+   Compile SDK - SDK 34
+   (AndroidUpsideDownCake)
 
- Primary Language - Java
+   Primary Language - Java
 
- Secondary Language - Null
+   Secondary Language - Null
 
- Build system - Gradle
+   Build system - Gradle
 
- Android Gradle Plugin - v8.5.2
+   Android Gradle Plugin - v8.5.2
 
-## Permissions
+ 🔐 Permissions
 
-Edge Panel uses Android's Accessibility Service to:
+  Edge Panel uses Android's Accessibility Service to:
 
-- Display the edge handle and panel.
-- Perform system navigation actions.
-- Trigger screenshots and the power menu.
-- Display the panel over other applications.
+   - Display the edge handle and panel.
+   - Perform system navigation actions.
+   - Trigger screenshots
+   - Trigger the power menu.
+   - Display the panel over other apps.
 
-The Modify System Settings permission is used for brightness and screen rotation controls.
+   The Modify System Settings permission  is used for brightness and screen  rotation controls.
 
-Camera access through Android's CameraManager is used to control the flashlight.
+   Camera access through Android's
+   CameraManager is used to control the
+   flashlight.
+   
+ 🛡️ Privacy
 
-## Privacy
+ Edge Panel does not collect any user
+ data and does not require an internet
+ connection
 
-Edge Panel does not require an internet permission in its current Android manifest.
+ Application shortcuts are populated
+ using Android's launcher activity
+ query.
 
-Application shortcuts are populated using Android's launcher activity query.
+📄 License
 
-## License
+ This project uses
+ GNU General Public License v3.0.
+ (GPL V3.0)
 
-Empty for now.
+ See the "LICENSE" (LICENSE) file for
+ details.
 
 ---
 
-Edge Panel — Your essential Android controls, just one swipe away.
+KoffeePanel — Your essential Android controls, just one swipe away.
